@@ -1,0 +1,107 @@
+/* LOGIN PAGE STYLE MATCHING HOMEPAGE */
+
+/* GENERAL PAGE STYLE */
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden; /* Prevents unwanted scrollbars */
+}
+
+/* THE VIDEO BACKGROUND */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* This makes it act like background-size: cover */
+  z-index: -1; /* Pushes the video behind the form */
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+  text-align: center;
+  position: relative; /* Ensures it stays above the fixed video */
+  z-index: 1; 
+}
+
+
+.title {
+    font-family: cursive;
+    font-size: 60px;
+    font-weight: bolder;
+    color: #326fa8;
+    letter-spacing: 1px;
+    text-shadow: 
+        -1px -1px 0 #7bbfff,  
+         1px -1px 0 #7bbfff,
+        -1px  1px 0 #7bbfff,
+         1px  1px 0 #7bbfff;
+}
+
+/* LOGIN BOX */
+.login-box {
+  background: transparent;
+  backdrop-filter: blur(10px);
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box h2 {
+  margin-bottom: 30px;
+  color: #326fa8;
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.0em;
+}
+
+/* INPUTS */
+.login-box input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #b9c7d6;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-box input:focus {
+  border-color: #326fa8;
+  background: #f9fbfd;
+}
+
+/* BUTTON */
+.login-box button {
+  padding: 12px;
+  border: none;
+  background: #326fa8;
+  color: white;
+  cursor: pointer;
+  border-radius: 12px;
+  font-size: 18px;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-box button:hover {
+  background: #224d75;
+}
+
+@media (max-width: 400px) {
+  .login-box {
+    width: 75%;
+    padding: 20px;
+    text-align: center;
+    margin: 30px auto;
+  }
+}

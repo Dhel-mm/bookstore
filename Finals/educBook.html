@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+    <link rel="stylesheet" href="educ.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon" href="logo.png"/>
+</head>
+<body>
+    <div class="container">
+        <a href="../Finals/homepage.html" class="exit-btn">
+            <i class="bi bi-x-lg"></i>
+        </a>
+
+        <!-- Left side: Book image and buttons -->
+        <div class="left-side">
+            <div class="left-wrapper">
+                <img src="image/1e.jpg" alt="Computer Programming (Alexander Bell)">
+                <h2 class="price" id="book-price">₱800.00</h2>
+                <div class="buttons">
+                    <button class="order-btn">Order Now</button>
+                    <button class="cart-btn">
+                        <img src="cart_icon.png" alt="Cart Icon" id="kart">Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right side: Book description -->
+        <div class="right-side">
+            <div class="description-content">
+                <h1>Computer Programming (Alexander Bell)</h1>
+                <p>
+                    Unlock the world of programming with Computer Programming by Alexander Bell! 
+                    This book is a comprehensive guide designed for beginners and intermediate learners alike.
+                </p>
+                <p>
+                    With clear explanations and practical examples, readers will gain confidence in tackling programming challenges, mastering multiple languages, and understanding how to work effectively in development teams.
+                </p>
+                <p>
+                    Key Features:</p>
+                    <ul>
+                        <li>Step-by-step guidance for beginners</li>
+                        <li>Practical examples and exercises</li>
+                        <li>Covers coding fundamentals, debugging, and problem-solving</li>
+                        <li>Insights into planning and teamwork in software development</li>
+                    </ul>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart modal -->
+    <div class="cart-modal" id="cart-modal">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <p>Total: <strong id="cart-total">₱0.00</strong></p>
+        <button id="checkout-btn">Checkout</button>
+        <button id="close-cart">Close</button>
+    </div>
+
+    <script src="function-btn.js"></script>
+</body>
+</html>

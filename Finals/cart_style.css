@@ -1,0 +1,305 @@
+/* RESET (match with main style) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    /* background: #eef3f8;
+    color:#333; */
+    background-image: url("bg\ cloud.png");  
+    background-size: cover;                  
+}
+
+/* EXIT */
+.exit-btn {
+  background-color: #224d75;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  transition: 0.3s ease;
+}
+
+
+.exit-btn i {
+  font-size: 1.4rem;
+  color: white;
+}
+
+
+.exit-btn:hover {
+  background-color: #5a77ff;
+  transform: scale(1.1);
+}
+
+
+/* CART CONTAINER */
+.cart-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    animation: fadeUp 0.4s ease;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.cart-container h2{
+    text-align: center;
+    color: #326fa8;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+.cart-container h3{
+    text-align: left;
+    color: #326fa8;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+/* CART ITEMS */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f9fbfd;
+    padding: 15px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.cart-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.cart-item img {
+    width: 75px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ITEM INFO */
+
+
+/* QUANTITY INPUT */
+.quantity {
+    width: 60px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #b9c7d6;
+    transition: 0.25s ease;
+}
+
+.quantity:focus {
+    border-color: #326fa8;
+    outline: none;
+    transform: scale(1.05);
+    background: #ffffff;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+    background: #ff5252;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #e04848;
+    transform: scale(1.1);
+}
+
+/* TOTAL SECTION */
+.total {
+    text-align: right;
+    margin: 15px 0;
+    font-size: 1.2rem;
+    color: #224d75;
+}
+
+/* CHECKOUT BUTTON */
+.checkout-btn {
+    width: 100%;
+    padding: 14px;
+    background: #326fa8;
+    color: white;
+    border: none;
+    font-size: 1.1rem;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.checkout-btn:hover {
+    background: #224d75;
+    transform: translateY(-4px);
+}
+/* Payment container */
+.payment {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Dropdown styling */
+#payment-method {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 220px;
+    background-color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover effect for dropdown */
+#payment-method:hover {
+    border-color: #326fa8;
+    box-shadow: 0 4px 12px rgba(50, 111, 168, 0.3);
+}
+
+/* Focus effect when clicked */
+#payment-method:focus {
+    outline: none;
+    border-color: #224d75;
+    box-shadow: 0 0 8px rgba(34, 77, 117, 0.6);
+}
+
+/* Change cursor and text color on hover */
+#payment-method option:hover {
+    background-color: #f0f8ff;
+    color: #224d75;
+}
+
+.pay{
+     font-weight: bold;
+    color: #224d75;
+}
+/* Quantity */
+/* Quantity wrapper */
+/* Quantity Wrapper */
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.item-details {
+    display: flex;
+    align-items: center; /* vertically center image and text */
+    gap: 15px;           /* space between image and text */
+    flex: 1;
+}
+
+.item-details img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Wrap title and price together to align properly */
+.item-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%; /* match image height */
+}
+
+.item-text p {
+    margin: 0;
+}
+
+/* Style price separately */
+.item-price {
+    font-weight: bold;
+    color: #224d75;
+}
+
+/* Quantity and remove button */
+.quantity-remove {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.item-details {
+    display: flex;
+    align-items: center; /* vertical alignment */
+    gap: 15px;           /* space between image and text */
+    flex: 1;
+}
+
+.item-details img {
+    width: 80px;          /* fixed width */
+    height: 100px;        /* fixed height */
+    object-fit: cover;    /* maintain aspect ratio and fill box */
+    border-radius: 8px;
+}
+
+.quantity-remove {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.quantity-remove label{
+    margin-right: 5px;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: #f0f0f0;
+}
+.remove-btn{
+    margin-left: 5px;
+    border-radius: 5px;
+    padding:  2px 5px;
+}
+.quantity-remove input{
+    width: 40px;
+    border-radius: 5px;
+    padding: 2px;
+    border: 1px solid #ccc;
+}

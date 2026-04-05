@@ -1,0 +1,274 @@
+/* GENERAL PAGE STYLE */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #eef3f8, #ffffff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 0;
+  animation: fadeInBody 1s ease;
+}
+
+@keyframes fadeInBody {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* ACCOUNT PAGE CONTAINER */
+.account-page {
+  background: white;
+  width: 900px;
+  border-radius: 25px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.account-page::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  width: 250px;
+  height: 250px;
+  background: #326fa8;
+  opacity: 0.08;
+  border-radius: 50%;
+  transform: rotate(45deg);
+}
+
+.account-page::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  right: -100px;
+  width: 250px;
+  height: 250px;
+  background: #224d75;
+  opacity: 0.08;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+}
+
+/* EXIT */
+.exit-btn {
+  background-color: #224d75;
+  backdrop-filter: blur(5px);
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  transition: 0.3s ease;
+}
+
+
+.exit-btn i {
+  font-size: 1.4rem;
+  color: white;
+}
+
+
+.exit-btn:hover {
+  background-color: #5a77ff;
+  transform: scale(1.1);
+}
+
+
+/* PROFILE SECTION */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.profile-section .profile-img img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #326fa8;
+  object-fit: cover;
+  transition: transform 0.5s, border-color 0.5s;
+}
+
+.profile-section .profile-img img:hover {
+  transform: translateY(-5px) rotate(10deg) scale(1.1);
+  border-color: #224d75;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.profile-section h2.username {
+  color: #326fa8;
+  font-size: 28px;
+  transition: color 0.3s;
+}
+
+.profile-section h2.username:hover {
+  color: #224d75;
+}
+
+.profile-section p {
+  font-size: 16px;
+  margin: 2px 0;
+}
+
+/* PROFILE SECTION WITH BACKGROUND IMAGE */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+
+  /* NEW BACKGROUND IMAGE */
+  background: url('bg\ cloud.png') no-repeat center center;
+  background-size: cover;
+
+  padding: 40px 20px;
+  border-radius: 20px;
+
+  /* Slight overlay for readability */
+  box-shadow: inset 0 0 0 1000px rgba(255, 255, 255, 0.4);
+
+  animation: fadeInUp 0.8s ease;
+}
+
+/* PROFILE BUTTONS */
+.profile-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+.profile-buttons button {
+  padding: 10px 25px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(135deg, #326fa8, #224d75);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.profile-buttons button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SECTION HEADINGS */
+.account-settings h3, .recent-orders h3, .wishlist h3, .reward-points h3, .support h3 {
+  color: #326fa8;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  position: relative;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* SECTION LISTS */
+.account-settings ul, .support ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.account-settings li, .support li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.account-settings li:hover, .support li:hover {
+  color: #224d75;
+  transform: translateX(5px);
+}
+
+/* PRODUCT IMAGES */
+.product-images {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90px;
+  transition: transform 0.3s;
+}
+
+.product-item img {
+  width: 90px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.product-item img:hover {
+  transform: scale(1.15) rotate(-2deg);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.product-name {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 6px;
+  font-weight: 600;
+  color: #224d75;
+  transition: color 0.3s;
+}
+
+.product-name:hover {
+  color: #326fa8;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.product-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.product-price {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0066cc; /* Matches your homepage theme */
+}
